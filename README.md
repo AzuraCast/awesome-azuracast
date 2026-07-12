@@ -67,6 +67,8 @@ Resources specifically for commercial operators or resellers.
 
 - **[AzuraCast WHMCS Module](https://git.tidynode.co.uk/AndyRixon/azuracast-whmcs-module)** (FOSS): A community-maintained WHMCS module for AzuraCast provisioning.
 
+- **[SonoVault](https://sonovault.now/soundexchange)** (Freemium): Takes an exported play log with just `artist + title` and fills in the ISRC and record label a royalty Report of Use needs. Those are the two fields AzuraCast's built-in SoundExchange export leaves blank. You get a filing-ready CSV out of it, and it also supports PPL (UK), GVL (DE), SENA (NL), SCPP (FR) and SOCAN/Re:Sound (CA). Free tier available.
+
 ## Miscellaneous Utilities
 Other tools or add-on scripts to enhance your AzuraCast experience.
 
